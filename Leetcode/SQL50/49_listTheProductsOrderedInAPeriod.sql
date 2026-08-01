@@ -1,3 +1,4 @@
+
 SELECT p.product_name, SUM(o.unit) AS unit
 FROM Products p
 JOIN Orders o
